@@ -1,3 +1,4 @@
+
 public class PartTimeEmployee extends Employee {
     private double hourlyRate;
     private int hoursWorked;

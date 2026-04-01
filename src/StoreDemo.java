@@ -1,3 +1,4 @@
+
 public class StoreDemo {
     public static void main(String[] args) {
         Printable[] items = {

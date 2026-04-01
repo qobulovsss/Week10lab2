@@ -1,3 +1,4 @@
+
 public class Product implements Printable{
 protected String name;
 protected double price;

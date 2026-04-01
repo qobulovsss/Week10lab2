@@ -1,3 +1,4 @@
+
 public class FullTimeEmployee extends Employee {
     private double annualSalary;
 

@@ -1,3 +1,4 @@
+
 public class DigitalProduct extends TaxableProduct {
     private String downloadUrl;
 

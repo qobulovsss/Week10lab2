@@ -1,3 +1,4 @@
+
 public abstract class Shape {
     protected String color;
     public Shape(String color) {

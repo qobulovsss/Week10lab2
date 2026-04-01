@@ -1,3 +1,4 @@
+
 public class TaxableProduct extends Product implements Taxable{
 public TaxableProduct(String name, double price){
 super(name, price);
